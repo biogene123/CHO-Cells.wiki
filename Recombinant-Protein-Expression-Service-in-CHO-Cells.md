@@ -1,0 +1,4 @@
+Creative Biogene is one of the few companies in the market that can provide services to offer commercial prototype production of monoclonal antibodies, vaccines, fusion proteins, and other biologics. With its state-of-the-art GMP manufacturing facilities and rich experience in CRISPR gene editing technology, Creative Biogene provides one-stop custom development services to global biopharmaceutical and biotechnology companies to ensure efficient and high-quality drug discovery and development.
+
+Our team can rapidly establish high-yield [stable CHO cell](https://www.creative-biogene.com/crispr-cas9/drug-discover/recombinant-protein-expression-service-in-cho-cells.html) populations for protein material production and single-cell cloning for faster delivery. This provides a quicker and more efficient pathway for IND applications, driving project development and accelerating commercialization timelines.
+
